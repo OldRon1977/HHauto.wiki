@@ -1,0 +1,8 @@
+* [Installation](https://github.com/Roukys/HHauto/wiki/Home/_edit#installation)
+   * [Pre-requisites](https://github.com/Roukys/HHauto/wiki/Home/_edit#Pre-requisites)
+   * [Install script](https://github.com/Roukys/HHauto/wiki/Home/_edit#Install-script)
+* [Debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Debugging)
+   * [Self debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Self-debugging)
+   * [Opening an issue](https://github.com/Roukys/HHauto/wiki/Home/_edit#Opening-an-issue)
+* [Proposing new ideas](https://github.com/Roukys/HHauto/wiki/Home/_edit#Proposing-new-ideas)
+* [Discussions](https://github.com/Roukys/HHauto/wiki/Home/_edit#Discussions)
