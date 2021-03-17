@@ -5,6 +5,7 @@
    * [Pre-requisites](https://github.com/Roukys/HHauto/wiki/Home/_edit#Pre-requisites)
    * [Install script](https://github.com/Roukys/HHauto/wiki/Home/_edit#Install-script)
 * [Debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Debugging)
+   * [Known Issues](https://github.com/Roukys/HHauto/wiki/Home/_edit#Known-Issues)
    * [Self debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Self-debugging)
    * [Opening an issue](https://github.com/Roukys/HHauto/wiki/Home/_edit#Opening-an-issue)
 * [Proposing new ideas](https://github.com/Roukys/HHauto/wiki/Home/_edit#Proposing-new-ideas)
@@ -19,6 +20,17 @@
 [Main version](https://github.com/Roukys/HHauto/raw/main/HHAuto.user.js)
 
 # Debugging
+## Known Issues
+### Script seems slow and is always on building list or collecting money.
+
+For all I've discovered that in Chrome or firefox based browsers inactive tab are slowed down:
+
+setTimeouts and setInterval are set to minimum 1sec if tab is inactive (this a old settings less visible)
+setTimeouts and setInterval are set to minimum 1min in certain conditions since January
+most of the script works with these, but where it loop the most it is in League for building opponent list and in harem for manual collection of salaries
+
+Only good solution I've found -> open each tab in a new window so it stays active...
+
 ## Self debugging
 
 1. Go in debug menu and use the button "Delete temp storage" to reset temp var,
