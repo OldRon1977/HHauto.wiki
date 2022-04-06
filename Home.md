@@ -7,6 +7,7 @@
 * [Debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Debugging)
    * [Known Issues](https://github.com/Roukys/HHauto/wiki/Home/_edit#Known-Issues)
    * [Self debugging](https://github.com/Roukys/HHauto/wiki/Home/_edit#Self-debugging)
+   * [Extracting the debug log](https://github.com/Roukys/HHauto/wiki/Home/_edit#Extracting-the-debug-log)
    * [Opening an issue](https://github.com/Roukys/HHauto/wiki/Home/_edit#Opening-an-issue)
 * [Proposing new ideas](https://github.com/Roukys/HHauto/wiki/Home/_edit#Proposing-new-ideas)
 * [Discussions](https://github.com/Roukys/HHauto/wiki/Home/_edit#Discussions)
@@ -38,6 +39,15 @@ Only good solution I've found -> open each tab in a new window so it stays activ
 1. If issue persist, try to only enable the faulty functionality,
 1. Re-do step 1 with only the functionality enabled,
 1. If issue persist, use debug menu to generate a log and open an issue.
+
+## Extracting the debug log
+1. Open Script menu : 
+![ScriptMenu](https://user-images.githubusercontent.com/73461293/161919199-8b9e701d-fb49-4a1e-9795-ea35ccb834fd.png)
+1. Open debug menu :
+![Capture d’écran 2022-04-06 à 09 10 26](https://user-images.githubusercontent.com/73461293/161919257-39eaa585-43a4-4ba4-b640-4dca0151d2b6.png)
+1. Extract the debug log : 
+![Capture d’écran 2022-04-06 à 09 10 41](https://user-images.githubusercontent.com/73461293/161919305-f178efd2-b61a-4cef-a3cd-eaf2ae0f8925.png)
+
 
 ## Opening an issue
 1. [New issue](https://github.com/Roukys/HHauto/issues/new/choose)
