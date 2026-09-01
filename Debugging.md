@@ -38,6 +38,11 @@ footer of the menu has a save button for exactly that.
 keeps its log in a ring buffer covering roughly the last 16 hours, so a log
 taken after the fact still contains what happened.
 
+Leave **Pipeline Diagnostics** (Global tab) off while you do this. The log
+records what the script did either way; the switch only adds a detailed line
+per step, and those lines fill the buffer faster, so the log ends up covering
+fewer hours. Turn it on only when asked for it.
+
 Attach that file to the issue. It carries what the script did and decided —
 that is usually the difference between a report that can be acted on and one
 that cannot.
