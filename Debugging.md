@@ -38,14 +38,30 @@ footer of the menu has a save button for exactly that.
 keeps its log in a ring buffer covering roughly the last 16 hours, so a log
 taken after the fact still contains what happened.
 
-Leave **Pipeline Diagnostics** (Global tab) off while you do this. The log
-records what the script did either way; the switch only adds a detailed line
-per step, and those lines fill the buffer faster, so the log ends up covering
-fewer hours. Turn it on only when asked for it.
-
 Attach that file to the issue. It carries what the script did and decided —
 that is usually the difference between a report that can be acted on and one
 that cannot.
+
+## Pipeline Diagnostics
+
+**Pipeline Diagnostics** in the Global tab is off by default, and an ordinary
+log does not need it. Without it the log already records which activity the
+script started, which one it skipped and why (each reason once, not on every
+tick), and when a run finished.
+
+Switched on, the log gets one line for every single step inside a run. That is
+what separates *the activity never started* from *it started and stopped at its
+third step*, so it is worth turning on when
+
+* an activity looks like it runs but nothing happens in the game,
+* the script seems to sit on one area and never moves on,
+* the order in which activities are worked through is in question,
+* or an issue asks you for it.
+
+It costs log volume: those extra lines fill the buffer faster, so the log then
+covers fewer hours. The useful way round it is to switch it on, reproduce the
+problem, save the log right afterwards, and switch it off again. The export
+records whether the switch was on, so there is no need to mention it.
 
 ## Timers
 
