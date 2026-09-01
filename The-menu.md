@@ -5,8 +5,9 @@ Since 8.10.0 the settings are grouped by area of the game instead of one long
 list. Every option carries a tooltip — hover it to see what it does and which
 values it accepts.
 
-<!-- SCREENSHOT: the menu button in the game, top right -->
-<!-- SCREENSHOT: the open menu with its tabs -->
+![The script button in the top right corner of the game](https://raw.githubusercontent.com/wiki/OldRon1977/HHauto/images/menu-button.png)
+
+![The open menu, Global tab](https://raw.githubusercontent.com/wiki/OldRon1977/HHauto/images/menu-open.png)
 
 ## Header and footer
 
@@ -14,10 +15,13 @@ The **master switch** sits at the top of the panel and turns the whole script
 off in one click.
 
 The footer holds the buttons that act on the configuration rather than on the
-game: save and load your settings, restore the defaults, change the order in
-which the script works through its activities (**Block order**) or the order of
-the menu itself (**Menu order**), plus the links to GitHub, to bug reporting,
-and to the **Debug Menu**.
+game: **Save Config** and **Load Config** for your settings, **Save defaults**,
+**Block Order** for the order in which the script works through its activities,
+**Menu Order** for the order of the menu itself, and on the right **Settings
+Survey**, **GitHub**, **Report Bugs** and **Debug Menu**.
+
+The number on each tab counts how many of its functions are switched on, so you
+can see at a glance where the script is active without opening every tab.
 
 ## Tabs
 

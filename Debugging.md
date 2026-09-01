@@ -26,7 +26,7 @@ only reliable way around it.
 4. Repeat step 1 with only that function enabled.
 5. If it survives that, produce a log and open an issue.
 
-<!-- SCREENSHOT: the Debug Menu with "Delete temp storage" and "Reset defaults" -->
+![The Debug Menu](https://raw.githubusercontent.com/wiki/OldRon1977/HHauto/images/debug-menu.png)
 
 **Reset defaults** in the same menu puts every setting back to its delivered
 state. Save your configuration first if you want it back afterwards — the
@@ -34,11 +34,9 @@ footer of the menu has a save button for exactly that.
 
 ## Producing a log
 
-The Debug Menu has a button that writes a log file. Since 8.10.0 the script
+**Save Debug** in the Debug Menu writes the log file. Since 8.10.0 the script
 keeps its log in a ring buffer covering roughly the last 16 hours, so a log
 taken after the fact still contains what happened.
-
-<!-- SCREENSHOT: the log button in the Debug Menu -->
 
 Attach that file to the issue. It carries what the script did and decided —
 that is usually the difference between a report that can be acted on and one
