@@ -34,9 +34,13 @@ footer of the menu has a save button for exactly that.
 
 ## Producing a log
 
-**Save Debug** in the Debug Menu writes the log file. Since 8.10.0 the script
-keeps its log in a ring buffer covering roughly the last 16 hours, so a log
-taken after the fact still contains what happened.
+**Save Debug** in the Debug Menu writes the log file. The script keeps its log
+in a ring buffer, so a log taken after the fact still contains what happened.
+How far back it reaches depends on how much the script does: with most
+activities switched on it wrote about 15,000 characters a minute in a test
+run, which fills the buffer in roughly nine hours; a quieter setup reaches
+further back. If the problem happened a while ago, save the log soon after
+you notice it.
 
 Attach that file to the issue. It carries what the script did and decided —
 that is usually the difference between a report that can be acted on and one

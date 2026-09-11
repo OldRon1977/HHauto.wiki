@@ -30,10 +30,10 @@ can see at a glance where the script is active without opening every tab.
 | ⚙️ Global | Koban spending switch and koban bank, paranoia mode, settings per tab, menu layout, free bundles and event chest |
 | 👁️ Display | Info panel, battle simulation, rewards recap, ad handling |
 | 📅 Daily Activities | Salaries, missions, contests, daily goals, free pachinko, quests, places of power, Path of Valor and Path of Glory collection |
-| 🗺️ Adventure | Troll battles and their thresholds, event and mythic event fights, love raids, girl skins, x10 and x50 fights |
+| 🗺️ Adventure | Troll battles and their thresholds, event and mythic event fights, love raids, girl skins; the x10 and x50 fight options appear only with debug mode on |
 | ❄️ Season | Season fights, focus, tier limit, collection |
 | 🏆 Leagues | League fights, opponent selection and sorting, target league, thresholds |
-| 🥊 Champions | Champions and club champion, ticket purchase with energy, champion filter |
+| 🥊 Champions | Champions and club champion, ticket purchase with energy, champion filter, Pantheon |
 | 🌀 Labyrinth | Difficulty, sweep, custom team builder |
 | 🛒 Market | Stat upgrades, books, gifts, boosters (buying and equipping), market tools |
 | 🎪 Events | Penta drill, seasonal event, double penetration, lively scene, sultry mysteries, boss bang, Path of Attraction |
