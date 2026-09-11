@@ -50,3 +50,15 @@ configured. **Kobans Bank** is the amount that is never touched.
 Several tabs have a **Threshold**: the amount of energy or combativity the
 script leaves alone. It is what keeps one activity from eating the points you
 wanted somewhere else.
+
+## Events that only hand out rewards
+
+Double penetration, lively scene and Path of Attraction have nothing to fight;
+the script only collects their rewards there. It opens these event pages only
+while one of their collect switches in the Events tab is on.
+
+## Stat upgrades
+
+**Stat upgrades** in the Market tab buys points up to the cap the game names
+for your level and stops when the game refuses a buy, for example because the
+money ran out.
