@@ -59,6 +59,6 @@ while one of their collect switches in the Events tab is on.
 
 ## Stat upgrades
 
-**Stat upgrades** in the Market tab buys points up to the cap the game names
-for your level and stops when the game refuses a buy, for example because the
-money ran out.
+**Buy stats** in the Market tab raises your hero's stats up to the cap the game
+names for your level. **Money to keep** is the amount it never spends: buying
+stops there, and it also stops if the game refuses a buy.
