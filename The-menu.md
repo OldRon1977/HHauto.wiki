@@ -57,6 +57,31 @@ Double penetration, lively scene and Path of Attraction have nothing to fight;
 the script only collects their rewards there. It opens these event pages only
 while one of their collect switches in the Events tab is on.
 
+The collect switches of double penetration, lively scene, the seasonal event
+and boss bang stay on between events. While no such event runs, the script
+does nothing for it and the info panel shows no timer for it; the next event
+is picked up with the switch as you left it.
+
+## Choosing what to collect
+
+Turning on the collect switch of a reward path or an event opens a popup with
+one checkbox per reward type. A tier is collected only when every reward in it
+has its box ticked.
+
+- **Toggle All** inverts every box.
+- **All but XP** ticks every box except Exp.
+- **Copy to all** copies the selection to the collect lists of every other
+  reward path and event, the daily goals and the free bundles. Sultry
+  Mysteries picks from rewards of its own and keeps its list.
+
+Mythic boosters, books and light bulbs count under **Boosters**, **Potions**
+and **Light Bulbs**; **Mythic Equipment** covers mythic equipment only, and
+**Equipment** the equipment of every other rarity.
+
+With **Show rewards recap** on (Display tab), the reward pages show a box
+**Unclaimed rewards** under *Claim All* with the sum of every reward still to
+claim on the page.
+
 ## Stat upgrades
 
 **Buy stats** in the Market tab raises your hero's stats up to the cap the game
