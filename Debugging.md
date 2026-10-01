@@ -3,7 +3,8 @@
 ## Before anything else
 
 Check the version you are running (Tampermonkey shows it, the script prints it
-in the console) against the [latest release](https://github.com/OldRon1977/HHauto/releases).
+in the console) against the newest entry in the
+[changelog](https://github.com/OldRon1977/HHauto/blob/main/CHANGELOG.md).
 A good part of what gets reported is already fixed in the current version.
 
 ## The script seems slow, or is stuck on one activity
