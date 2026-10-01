@@ -16,6 +16,27 @@ opponent list or collecting salaries in the harem.
 Keeping the game in its own window, rather than in a background tab, is the
 only reliable way around it.
 
+## The script stands still and a red notice is at the top
+
+While you work on a team or on your hero's gear, the script pauses on
+purpose. Opening **Team optimization** on the edit-team page or the **HH Gear**
+menu on the market starts the pause; it holds through every reload of that
+work, and through Stuff Team, Level-up gear and Upgrade Gear on the pages they
+visit. The red notice at the top of the page says what it is paused for and
+how many minutes are left.
+
+The pause ends
+
+* when you leave the team page or the market yourself,
+* when you press **Resume automation** in the notice,
+* after 15 minutes without mouse, keys, wheel or touch on the page — a
+  running calculation and every step of a run count as activity,
+* when Level-up gear or Upgrade Gear runs out of material or money: the run
+  stops and goes to the home page.
+
+If the minutes jump back to 15 although nobody touched the page, the log says
+why: look for `Work pause: activity after ... quiet -- ...`.
+
 ## Narrowing a problem down
 
 1. Open the **Debug Menu** from the footer of the script menu and use
