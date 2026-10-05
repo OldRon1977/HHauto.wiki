@@ -38,6 +38,15 @@ The pause ends
 If the minutes jump back to 15 although nobody touched the page, the log says
 why: look for `Work pause: activity after ... quiet -- ...`.
 
+## The script fights only in the season and a blue notice is at the top
+
+A **Season target** is running (see [The menu](The-menu#season-target)). Until
+it is reached, the script fights in the season and does nothing else. The blue
+notice shows the count; **Cancel target** ends it. A green notice afterwards
+shows how it ended and stays until you press **OK**.
+
+The log says why a target ended: look for `Season target: ended -- ...`.
+
 ## Narrowing a problem down
 
 1. Open the **Debug Menu** from the footer of the script menu and use

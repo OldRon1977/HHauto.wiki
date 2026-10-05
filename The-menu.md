@@ -82,6 +82,33 @@ With **Show rewards recap** on (Display tab), the reward pages show a box
 **Unclaimed rewards** under *Claim All* with the sum of every reward still to
 claim on the page.
 
+## Season target
+
+On the season page, the **Season target** button beside **Find Opponents**
+fights in the season until a number is reached. Choose **Wins**, or **Fights,
+won or lost**, enter the number and press **Start**.
+
+While the target runs, the season settings in the Season tab do not apply —
+thresholds, Max Tier, Season focus, Boosted only, Skip low mojo — and no other
+activity runs in between. The script picks the opponent with the best chance
+to win; among equal chances, the one worth the most mojo. **Pass 3 reds**
+applies as set. Wins are counted from the season mojo before and after each
+fight.
+
+- **Kisses:** with none left the target stops. With **Buy kisses with kobans**
+  ticked it buys one kiss at a time instead, as long as the **Kobans Bank**
+  stays untouched. This needs **Spend Kobans** on.
+- **Mouse Pause:** your click on Start counts as mouse activity, so the first
+  fight waits until the Mouse Pause has run out.
+- **Ending it:** a blue notice at the top shows the count, with **Cancel
+  target**. Leaving the season pages or starting a fight yourself also ends
+  the target — noticed once the Mouse Pause is over. Come back before that and
+  it carries on.
+- **The result:** when the target is reached or runs out of kisses, a green
+  notice shows the result on every page until you press **OK**, at most 30
+  minutes. The rest of the automation carries on meanwhile. The info panel
+  shows the count as well.
+
 ## Stat upgrades
 
 **Buy stats** in the Market tab raises your hero's stats up to the cap the game
