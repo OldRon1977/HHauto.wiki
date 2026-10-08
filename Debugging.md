@@ -60,6 +60,18 @@ the pause runs, the labyrinth row in the info box is yellow and says
 The log shows each draw (`Labyrinth: draw 2/3 against ...`) and the pause
 (`... changed nothing (draw), pausing 60 minutes.`).
 
+## The labyrinth stops in the team editor
+
+The game keeps **Validate** in the team editor disabled while it saves the
+team, and lets it go only when the save succeeds. If it stays disabled on a
+full team, the script waits 15 seconds, reloads the editor once and, if
+Validate is still disabled, pauses the labyrinth for 30 minutes; everything
+else carries on.
+
+The log says why: `Labyrinth team save refused: ...` carries the game's
+answer, and `Labyrinth team editor: Validate ...` lists the team's slots and
+what the script did.
+
 ## Narrowing a problem down
 
 1. Open the **Debug Menu** from the footer of the script menu and use
