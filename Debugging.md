@@ -80,11 +80,15 @@ footer of the menu has a save button for exactly that.
 
 **Save Debug** in the Debug Menu writes the log file. The script keeps its log
 in a ring buffer, so a log taken after the fact still contains what happened.
-How far back it reaches depends on how much the script does: with most
-activities switched on it wrote about 15,000 characters a minute in a test
-run, which fills the buffer in roughly nine hours; a quieter setup reaches
-further back. If the problem happened a while ago, save the log soon after
-you notice it.
+How far back it reaches depends on how much the script does. Three user logs
+measured over a quiet stretch wrote between about 40 and 300 KB an hour,
+so the buffer of roughly 5.5 MB held between a day and several days; a busy
+labyrinth or champion run fills it faster. If the problem happened a while
+ago, save the log soon after you notice it.
+
+Reading it: the times are your local time, and the file names your time zone
+in `HHAuto_timeZone`. A line that repeats straight after itself is written
+once, followed by `(same line N more times)`.
 
 Attach that file to the issue. It carries what the script did and decided —
 that is usually the difference between a report that can be acted on and one
@@ -95,7 +99,8 @@ that cannot.
 **Pipeline Diagnostics** in the Global tab is off by default, and an ordinary
 log does not need it. Without it the log already records which activity the
 script started, which one it skipped and why (each reason once, not on every
-tick), and when a run finished.
+tick), and when a run finished. An activity that starts and finds nothing to
+do leaves a single `ev=idle` line until it does something again.
 
 Switched on, the log gets one line for every single step inside a run. That is
 what separates *the activity never started* from *it started and stopped at its
