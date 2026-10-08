@@ -47,6 +47,19 @@ shows how it ended and stays until you press **OK**.
 
 The log says why a target ended: look for `Season target: ended -- ...`.
 
+## The labyrinth waits and its row in the info box is yellow
+
+The labyrinth pauses after three draws in a row against the same opponent.
+A fight counts as a draw when it changes nothing the labyrinth page shows:
+the same opponent stays next with the same power, and your squad keeps its
+health. After the third one the labyrinth waits 60 minutes, and the rest of
+the script carries on in the meantime; then it tries three more times. While
+the pause runs, the labyrinth row in the info box is yellow and says
+**paused: draw**.
+
+The log shows each draw (`Labyrinth: draw 2/3 against ...`) and the pause
+(`... changed nothing (draw), pausing 60 minutes.`).
+
 ## Narrowing a problem down
 
 1. Open the **Debug Menu** from the footer of the script menu and use
