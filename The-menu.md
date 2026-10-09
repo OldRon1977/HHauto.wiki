@@ -82,6 +82,24 @@ With **Show rewards recap** on (Display tab), the reward pages show a box
 **Unclaimed rewards** under *Claim All* with the sum of every reward still to
 claim on the page.
 
+## Collect all
+
+Next to most collect switches sits a **Collect all** switch. Near the end of
+the event it collects every tier, whatever the collect list says. **Collect
+all timer** (Global tab, *Timing & safety*) sets how many hours before the end
+that starts.
+
+For Path of Valor, Path of Glory, the season, the seasonal event and the penta
+drill:
+
+- Inside that window, every visit the script makes to the event page collects
+  everything, including the visits for the normal collection.
+- The script comes back on its own a few minutes after the window opens, and
+  once more 10 to 15 minutes before the end, so a tier reached in the last
+  hours is collected too.
+- Opening the event page yourself collects nothing; that is left to the
+  script's own visits.
+
 ## Season target
 
 On the season page, the **Season target** button beside **Find Opponents**
