@@ -127,6 +127,26 @@ fight.
   minutes. The rest of the automation carries on meanwhile. The info panel
   shows the count as well.
 
+## Level-up team
+
+On the edit-team page, **Team optimization** opens a popup with
+**Level-up team XP & grades** above **Stuff Team**. It takes every girl in the
+hexagons who is not fully developed, leader first, and gives her all the grades
+and then all the levels your resources allow. It starts without a question.
+
+- **Grades:** Max Grade-up, or the gifts in the inventory when the money does
+  not cover it, then every grade quest, the last one included.
+- **Levels:** at the level cap the girl is awakened first, then Max Level-up
+  uses the books and the gems for the awakenings.
+- **What it spends:** money, gifts, books and gems — never kobans.
+- **When it cannot go on:** a grade quest the money does not cover, or an
+  awakening the game refuses, is passed over. That girl keeps what she got and
+  the next one follows.
+- **The end:** the run comes back to the edit-team page, which shows the saved
+  team. A line-up in the hexagons that was not saved is gone then.
+
+Skills unlock by grade and level, so **Stuff Team** comes after it.
+
 ## Stat upgrades
 
 **Buy stats** in the Market tab raises your hero's stats up to the cap the game

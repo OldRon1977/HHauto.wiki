@@ -22,8 +22,8 @@ only reliable way around it.
 While you work on a team or on your hero's gear, the script pauses on
 purpose. Opening **Team optimization** on the edit-team page or the **HH Gear**
 menu on the market starts the pause; it holds through every reload of that
-work, and through Stuff Team, Level-up gear and Upgrade Gear on the pages they
-visit. The red notice at the top of the page says what it is paused for and
+work, and through Level-up team, Stuff Team, Level-up gear and Upgrade Gear on
+the pages they visit. The red notice at the top of the page says what it is paused for and
 how many minutes are left.
 
 The pause ends
