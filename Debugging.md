@@ -128,6 +128,44 @@ covers fewer hours. The useful way round it is to switch it on, reproduce the
 problem, save the log right afterwards, and switch it off again. The export
 records whether the switch was on, so there is no need to mention it.
 
+## A dump of the game state
+
+For a bug that depends on what the game shows, a dump of the page helps more
+than a description. The inspector userscript makes one, and its share mode
+anonymises it for a public issue.
+
+1. Install it:
+   <https://github.com/OldRon1977/HHauto/raw/main/bonus-scripts/HHAuto_debug_inspector.user.js>
+2. Open the page where the problem occurs and wait until it has loaded.
+3. Click the orange **DUMP FOR SHARING** button in the inspector overlay. The
+   dump downloads as one JSON file.
+4. Attach it to the issue.
+
+Share mode removes the hero nickname, chat token, club details, exact XP, the
+browser fingerprint blocks and most HHAuto settings. Girls, opponents and ids
+are pseudonymised with a fresh salt per dump, so two dumps of the same player
+cannot be linked. A dump that went through it carries `meta.pii.mode` =
+`"share"` and an audit block at `meta.pii.layer_counts`. The full field list is
+in [`docs/reference/inspector-pii-share-mode.md`](https://github.com/OldRon1977/HHauto/blob/main/docs/reference/inspector-pii-share-mode.md).
+
+## Network capture for "Access forbidden"
+
+For "Access forbidden" pages, or anything that looks like requests getting in
+each other's way, the network sniffer records every request a userscript can
+see (XHR, fetch, sendBeacon, WebSocket, EventSource, and the browser's resource
+timing as a catch-all) and shows a live counter in the top right corner.
+
+1. Install it:
+   <https://github.com/OldRon1977/HHauto/raw/main/bonus-scripts/HHAuto_network_sniffer.user.js>
+2. Switch HHAuto off (Tampermonkey dashboard, or the master switch), so it does
+   not interfere.
+3. Reload the page where the Forbidden happens and repeat the clicks that cause
+   it.
+4. In the browser console, `__x1598.stats()` gives a summary and
+   `__x1598.dumpAll()` the full table; the **CSV** and **JSON** buttons in the
+   overlay copy a dump to the clipboard.
+5. Remove session tokens (`sess=...`) and attach the dump to the issue.
+
 ## Timers
 
 If one activity waits far longer than it should, the Debug Menu lets you pick a
