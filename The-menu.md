@@ -127,27 +127,39 @@ fight.
   minutes. The rest of the automation carries on meanwhile. The info panel
   shows the count as well.
 
-## Prepare for Calculation
+## Team calculation
 
-On the edit-team page, **Team optimization** opens a popup with **Prepare for
-Calculation** above the rubrics. It resets the skills of every girl and takes
-off all items, so the calculation compares the girls themselves: skills and
-items a girl holds today are part of her stats, and they would make her look
-better than a girl who gets the same after Stuff Team.
+On the edit-team page, **Team optimization** opens a popup with the team
+rubrics. Every rubric compares the girls without the gear and the skills they
+hold today, so a girl does not win only because she already wears good items or
+holds skills. Nothing is reset for it: the script calculates each girl from her
+base stats, which it reads once from the harem list and keeps.
 
-- **Before it starts:** a window shows how many girls carry items and skills,
-  the estimated cost, and the **Money to keep** of Stuff Team. **Launch** runs
-  it, **Back** returns to the popup.
-- **What it spends:** money, 5M per skill point. A girl whose reset would take
-  the money below the limit keeps her skills.
-- **The end:** the edit-team page reloads.
+- **The first run:** reads the harem list and lets the game calculate ten
+  teams; on a large harem this takes up to a minute. After that a rubric takes
+  a few seconds.
 - **What the rubrics count:** every candidate as she will be after Stuff Team
   — Tier 2 stats, the Tier 3 trait bonus on the team's damage, Tier 4 for every
   girl and Tier 5 for the leader in the league simulation. The "best now"
   rubrics count the tiers her level and grades unlock today, the "possibly
-  best" rubrics all of them.
-- **The order afterwards:** calculate, **Apply**, **Level-up team**, **Stuff
-  Team**, **Best gear**.
+  best" rubrics all of them at level 750.
+- **The order afterwards:** **Apply**, **Level-up team**, **Stuff Team**,
+  **Best gear**.
+
+## Unequip & Unskill
+
+In the right-hand column of the popup, under **Unequip All**. It takes off all
+items and resets the skills of every girl in the game. It is optional: the team
+calculation does not need it, and it does not necessarily give a better team.
+Use it to start over with a bare harem, or to free the items and bulbs held by
+girls outside the team.
+
+- **Before it starts:** a window shows the warning, how many girls carry items
+  and skills, the estimated cost, and the **Money to keep** of Stuff Team.
+  **Launch** runs it, **Back** returns to the popup.
+- **What it spends:** money, 5M per skill point. A girl whose reset would take
+  the money below the limit keeps her skills.
+- **The end:** the edit-team page reloads.
 
 ## Level-up team
 
