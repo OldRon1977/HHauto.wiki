@@ -143,6 +143,9 @@ base stats, which it reads once from the harem list and keeps.
   girl and Tier 5 for the leader in the league simulation. The "best now"
   rubrics count the tiers her level and grades unlock today, the "possibly
   best" rubrics all of them at level 750.
+- **The result:** the seven girls, leader first, each with her element and
+  rarity and, under her name, her eye colour, hair colour, zodiac sign and
+  favourite position. Girls not in the hexagons are marked.
 - **When the calculation does not fit:** if the team formula misses the
   game's own calculation by more than 5 %, the rubric shows a warning instead
   of a team — most often a booster ran out while it calculated. Reload the
