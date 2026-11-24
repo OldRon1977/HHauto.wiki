@@ -138,6 +138,10 @@ base stats, which it reads once from the harem list and keeps.
 - **The first run:** reads the harem list and lets the game calculate ten
   teams; on a large harem this takes up to a minute. After that a rubric takes
   a few seconds.
+- **How the team is found:** the rubrics weigh a large set of candidate
+  teams, then swap one girl at a time — from the best candidate and from the
+  team in the hexagons — until no swap makes the team stronger. The leader
+  stays a girl of the same rarity and leader skill.
 - **What the rubrics count:** every candidate as she will be after Stuff Team
   — Tier 2 stats, the Tier 3 trait bonus on the team's damage, Tier 4 for every
   girl and Tier 5 for the leader in the league simulation. The "best now"
