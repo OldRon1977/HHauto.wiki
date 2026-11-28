@@ -34,7 +34,7 @@ can see at a glance where the script is active without opening every tab.
 | ❄️ Season | Season fights, focus, tier limit, collection |
 | 🏆 Leagues | League fights, opponent selection and sorting, target league, thresholds |
 | 🥊 Champions | Champions and club champion, ticket purchase with energy, champion filter, Pantheon |
-| 🌀 Labyrinth | Difficulty, sweep, custom team builder |
+| 🌀 Labyrinth | Difficulty, path (plans the whole floor: treasures first, most red, avoid red, XP, kisses, or step by step), sweep, custom team builder |
 | 🛒 Market | Stat upgrades, books, gifts, boosters (buying and equipping), market tools |
 | 🎪 Events | Penta drill, seasonal event, double penetration, lively scene, sultry mysteries, boss bang, Path of Attraction |
 | 💕 Harem | Missing girl avatars, harem tools, skill buttons |

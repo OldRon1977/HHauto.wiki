@@ -60,6 +60,23 @@ the pause runs, the labyrinth row in the info box is yellow and says
 The log shows each draw (`Labyrinth: draw 2/3 against ...`) and the pause
 (`... changed nothing (draw), pausing 60 minutes.`).
 
+## Which way the labyrinth takes
+
+With **Path** set to a strategy, the script plans the floor from the hero to
+the boss after every step and enters the first hex of that plan. The log shows
+the plan as row/hex and type:
+`Labyrinth treasure path: 3/2 treasure, 4/2 opponent_medium, ... 11/1 opponent_boss`.
+The log uses the internal names: `treasure` is Treasures first, `red` Most
+red, `safe` Avoid red, `xp` XP, `kisses` Kisses.
+
+If no plan can be made, the script chooses step by step for that move and
+says so: `Labyrinth: no ... path on this board, choosing step by step.` or
+`Labyrinth: planned hex ... not clickable, choosing step by step.`
+
+With **Wait for contest** on, the labyrinth stops shortly before the daily
+contest ends and carries on once the next contest has started. A run can stop
+in the middle of a floor there; nothing is wrong.
+
 ## The labyrinth stops in the team editor
 
 The game keeps **Validate** in the team editor disabled while it saves the
