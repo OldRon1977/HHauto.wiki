@@ -150,6 +150,16 @@ base stats, which it reads once from the harem list and keeps.
 - **The result:** the seven girls, leader first, each with her element and
   rarity and, under her name, her eye colour, hair colour, zodiac sign and
   favourite position. Girls not in the hexagons are marked.
+- **Why a girl is in:** under every marked girl, the hexagon girl she replaces
+  and what she brings over her, split into stats, elements and Tier 3. Girls
+  the calculation cannot tell apart do not replace one another; the hexagons
+  stay.
+- **Your team against the proposal:** when the hexagons hold another team, a
+  line under the result splits the gap between them the same way.
+- **Why not?:** type a girl's name in the field under a result. It shows what
+  she would change on each position of the proposed team, split the same way;
+  the league rubrics add the change in expected points. Position 1 is tried
+  only for girls of the leader's rarity and leader skill.
 - **When the calculation does not fit:** if the team formula misses the
   game's own calculation by more than 5 %, the rubric shows a warning instead
   of a team — most often a booster ran out while it calculated. Reload the
@@ -162,8 +172,8 @@ base stats, which it reads once from the harem list and keeps.
 In the right-hand column of the popup, under **Unequip All**. It takes off all
 items and resets the skills of every girl in the game. It is optional: the team
 calculation does not need it, and it does not necessarily give a better team.
-Use it to start over with a bare harem, or to free the items and bulbs held by
-girls outside the team.
+Use it to start over with a bare harem, or to free the bulbs held by girls
+outside the team. Their items do not need it: **Best gear** takes them.
 
 - **Before it starts:** a window shows the warning, how many girls carry items
   and skills, the estimated cost, and the **Money to keep** of Stuff Team.
@@ -171,6 +181,20 @@ girls outside the team.
 - **What it spends:** money, 5M per skill point. A girl whose reset would take
   the money below the limit keeps her skills.
 - **The end:** the edit-team page reloads.
+
+## Team gear
+
+In the popup, under **Team gear**. **Best gear** plans the items of the girls in
+the hexagons as a whole team; **Possibly best gear** does the same with mythics
+counted at level 10, where **Level-up gear** takes them. Both show the plan
+first; nothing is equipped before **Equip**.
+
+- **Where the items come from:** the inventory and what every girl wears, the
+  team's and the rest of the harem's. The plan names the girl an item comes
+  from. Only what the team gets is taken off her; the rest of the harem keeps
+  its gear. Among equal items a free one comes first.
+- **The order:** the strongest items go down the team, leader first; among
+  equal items the team gets the most resonance.
 
 ## Level-up team
 
